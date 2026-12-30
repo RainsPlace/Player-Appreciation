@@ -271,7 +271,7 @@ select:focus{border-color:var(--purple);}
       <button class="sb-btn"        data-tab="wbo"         onclick="switchTab('wbo')">        🎰 Whit's Bounty Open</button>
       <button class="sb-btn"        data-tab="nlhe"        onclick="switchTab('nlhe')">       🃏 NLHE Monthly</button>
       <button class="sb-btn"        data-tab="nlohl"       onclick="switchTab('nlohl')">      ♣ Omaha Monthly</button>
-      <button class="sb-btn"        data-tab="mg"          onclick="switchTab('mg')">         🌙 Midnight Grind</button>
+      <button class="sb-btn"        data-tab="mg"          onclick="switchTab('mg')">         🃏 PA NLHE</button>
       <button class="sb-btn"        data-tab="se"          onclick="switchTab('se')">         ✨ Special Events</button>
       <div class="sb-divider"></div>
       <button class="sb-btn"        data-tab="champions"   onclick="switchTab('champions')">  👑 Champions</button>
@@ -668,7 +668,7 @@ var GAME_CONFIG = {
   wbo:   { name: "Whit's Bounty Open",   abbr: 'WBO',   accent: 'var(--accent-wbo)',  hasBounty: true  },
   nlhe:  { name: 'LI Open NLHE Monthly', abbr: 'NLHE',  accent: 'var(--accent-nlhe)', hasBounty: false },
   nlohl: { name: 'LI Open NLOHL Monthly',abbr: 'NLOHL', accent: 'var(--accent-nlohl)',hasBounty: false },
-  mg:    { name: 'Midnight Grind',        abbr: 'MG',    accent: 'var(--accent-mg)',   hasBounty: false },
+  mg:    { name: 'Player Appreciation NLHE', abbr: 'PA NLHE', accent: 'var(--accent-mg)', hasBounty: false },
   se:    { name: 'Special Events',        abbr: 'SE',    accent: 'var(--accent-se)',   hasBounty: false }
 };
 var GAME_KEYS = ['wbo','nlhe','nlohl','mg','se'];
@@ -802,7 +802,7 @@ function renderLeaderboard() {
     { key: 'wbo',      label: "WHIT'S BOUNTY",      cls: 'panel-wbo'     },
     { key: 'nlhe',     label: 'NLHE MONTHLY',       cls: 'panel-nlhe'    },
     { key: 'nlohl',    label: 'OMAHA MONTHLY',      cls: 'panel-nlohl'   },
-    { key: 'mg',       label: 'MIDNIGHT GRIND',     cls: 'panel-mg'      },
+    { key: 'mg',       label: 'PA NLHE',             cls: 'panel-mg'      },
     { key: 'se',       label: 'SPECIAL EVENTS',     cls: 'panel-se'      }
   ];
 
@@ -1037,7 +1037,7 @@ function gameNameToKey(name) {
   if (n === "Whit's Bounty Open")    return 'wbo';
   if (n === 'LI Open NLHE Monthly')  return 'nlhe';
   if (n === 'LI Open NLOHL Monthly') return 'nlohl';
-  if (n === 'Midnight Grind')        return 'mg';
+  if (n === 'Player Appreciation NLHE') return 'mg';
   if (n === 'Special Events')        return 'se';
   return '';
 }
